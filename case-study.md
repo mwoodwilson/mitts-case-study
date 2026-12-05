@@ -203,7 +203,8 @@ The research measured 280 calls from nine coaches in public coaching videos, use
 - **Three pass/fail gates, checked by code:** every line has a recording; no product rule is broken (for example, the trainer's own combos never slip toward the opponent's power hand); every round has the right skeleton.
 - **Six scores, never averaged.** A session scoring 5/5/1/5/5/5 has a variety problem; an average of 4.3 would bury it.
 - **Who judges:** code scores everything with a right answer. The AI proposes judgment calls (pacing, whether a line sounds like a real cornerman) with a one-line reason each. I have the final word.
-- **Trust is earned with a number:** the AI grades alone only after matching me on at least 80 percent of tags, and within one point on 80 percent of scores, for two rounds running.
+- **Trust has to be earned with a number:** the rubric lets the AI grade alone only after it matches me on at least 80 percent of tags, and within one point on 80 percent of scores, for two rounds running.
+- **Where that stands:** the bar is set but not yet met or measured. I have graded one round so far; the agreement rate was never calculated, and a second round's worksheet went unanswered. So the AI does not grade alone, and every judgment call so far has been mine. Round 2 runs after release, on fresh transcripts.
 - **Every judgment I make that code could have made becomes a new code check,** so the rubric keeps hardening into automated tests.
 
 Grading changed the product directly: beginners never throw the same hand twice in a row (the double jab aside), lines no cornerman would say were cut, and the advice lines between combos were removed.

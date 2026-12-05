@@ -3,6 +3,8 @@
 > **What this is.** The rubric used to grade what the trainer says, version 2 (5 November). Reproduced with light edits; internal file references are removed. "The owner" is me.
 >
 > **What to notice.** Hard gates before scores. Scores reported separately, never averaged. Code does everything with a right answer; the AI proposes judgment calls with reasons; the owner has the final word. The AI earns the right to grade alone with a measured agreement rate. Versions aren't comparable across a rubric change, and the rubric says so.
+>
+> **Where it stands.** One round has been graded so far. The agreement rate in section 4 has not been measured yet, so the AI does not grade alone. Round 2 runs after release, on fresh transcripts.
 
 ---
 

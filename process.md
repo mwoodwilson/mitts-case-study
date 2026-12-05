@@ -67,7 +67,7 @@ Some quality can't be unit-tested: does a round *flow*, does a line sound like a
 - Code runs the pass/fail gates and the countable scores.
 - Claude proposes the judgment calls, each with a one-line reason.
 - I agree or disagree, and have the final word.
-- Claude grades alone only after matching me on 80 percent of calls for two rounds running.
+- Claude may grade alone only after matching me on 80 percent of calls for two rounds running. That hasn't happened yet: one round is graded, agreement hasn't been measured, and round 2 runs after release.
 - Any judgment I make that code could have made becomes a new code check.
 
 The same shape worked for the voice: measure what can be measured (pitch, loudness, jitter, the right words), present side-by-side samples, and let my ear make the call. See [examples/voice-research.md](examples/voice-research.md).

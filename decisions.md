@@ -213,7 +213,7 @@ How to read it:
 
 **Boxing rounds have no ending block.** Combos run to the bell.
 
-**Eval rubric v2.** Three pass/fail gates and six scores, never averaged. Code checks anything with a right answer; the AI proposes judgment calls; I have the final word. The AI grades alone only after 80 percent agreement with me. See [examples/eval-rubric.md](examples/eval-rubric.md).
+**Eval rubric v2.** Three pass/fail gates and six scores, never averaged. Code checks anything with a right answer; the AI proposes judgment calls; I have the final word. The AI may grade alone only after 80 percent agreement with me for two rounds running; that bar is set but not yet measured (one round graded so far), so it doesn't grade alone yet. See [examples/eval-rubric.md](examples/eval-rubric.md).
 
 ## Before 11 November (summary)
 
