@@ -10,6 +10,32 @@ How to read it:
 
 ---
 
+## 6 December
+
+**Release 1.0 first; accounts and workout tracking ship as 1.1.** I asked for accounts and a workout tracking system, modelled on how the most successful fitness and habit apps bring people back. The team's recommendation was not to hold the release for it, and I agreed. Why: the release candidate had just passed my phone check, and accounts change the privacy policy, the App Store privacy answers and the Terms, which deserve their own research, spec and review. Cost: 1.0 goes out with no tracking, and 1.1 asks everyone to accept new Terms.
+- This reverses two earlier choices (no accounts or server; workout history removed on purpose). It is logged as a reversal, with what it brings: a sign-in system, somewhere to keep data, Sign in with Apple and in-app account deletion.
+- Order of work for 1.1: research, then a WHEN/THEN spec and mocks for my approval, then the build.
+
+**The release candidate passed my phone check.** Two TestFlight builds in a row passed the full release check on my phone.
+
+**Build screen changes from my phone check.** Coach Mode's settings come first; every label on the screen shares one style; explanations sit behind a tappable "i" that opens the same bottom sheet everywhere; an empty list says what goes there. Cost: one heading is slightly smaller than the one I approved in November, and the page is a little longer.
+
+**"I can't delete the only round": checked before fixed.** My report didn't reproduce: a lone round could be deleted three ways from its own menu. The real gap was that the list itself offered no way to delete. A row now swipes left to Delete, as rows do elsewhere in the app, with Undo. Cost: one more gesture on rows that also drag to reorder.
+
+## 4 December
+
+**This case study's eval claims made exact.** It said the AI grades alone after matching my judgment 80% of the time. That bar was set but never measured: one round was graded and the agreement rate was never calculated. The case study now says so everywhere it comes up. Cost: none; the claim is smaller and true.
+
+**The second eval round runs after release, on fresh transcripts.** It measures the agreement rate for the first time. Cost: my time to grade one round.
+
+**Trainer lines that aren't plain punch combos will show in the paused list with Rewind only.** After release, with a spec and a mock first. The list turned out wider than footwork: 16 lines, mostly advanced feints.
+
+## 24 November
+
+**Welcome: the quote moves to the middle.** Of two mocks I chose the one the team didn't recommend: the logo stays at the top and the quote sits centred between it and the button. Cost: one test updated to the new position.
+
+**A cosmetic flaw in share links, left alone.** Messages underlines only the first part of a share link, though a tap still adds the whole workout. Why: changing the link's format to fix an underline would risk links people have already sent.
+
 ## 23 November
 
 **Intermittent test failures: diagnose first, never weaken a test.** Eight tests failed now and then. Each was diagnosed before anything changed, and in every case the app was right: the test's expectation was stricter than the approved behaviour on a rare random draw. Each check stayed at least as strict, and each failing case is now pinned as its own named test.

@@ -30,6 +30,7 @@
 | One "Keep coaching in the background" switch, off by default | Less fine-grained control, in exchange for predictable behaviour (iOS can't reliably tell locking the phone from switching apps). |
 | Rename the product without migrating any user data | Internal names keep the old word, in exchange for zero risk to saved workouts and share links already sent. |
 | Draw our own menus when iOS 26 restyled the system ones | About half a session of work, and menus no longer follow Apple's future restyles automatically. In return, menus match the approved design on every iOS version. |
+| Release 1.0 first; accounts and workout tracking follow as 1.1 | 1.0 ships without tracking, in exchange for releasing a build that had already passed its checks and giving accounts their own research, spec and privacy review. |
 
 ## Before and after: the Card redesign
 
@@ -50,4 +51,4 @@ During a round, the live round is a lit card you can read from across the room. 
 
 ## Status
 
-Built and in TestFlight: the engine rebuild, the native audio player, background coaching, the audit fixes, the rename, the rebuilt coach voice and the full Card redesign. The redesign shipped to TestFlight and passed my release check on a real phone before it was merged. Left before App Store resubmission: a licence check on the logo's source photo, one more TestFlight build, and approving the App Review notes. Not yet released; nothing here claims users or revenue.
+Built and in TestFlight: the engine rebuild, the native audio player, background coaching, the audit fixes, the rename, the rebuilt coach voice and the full Card redesign. The redesign shipped to TestFlight and passed my release check on a real phone before it was merged. The 1.0 release candidate passed the same check on 6 December. Left before App Store resubmission: a licence check on the logo's source photo and approving the App Review notes. Next, as version 1.1: accounts and workout tracking, starting with research and a spec. Not yet released; nothing here claims users or revenue.

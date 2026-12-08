@@ -263,6 +263,10 @@ With the redesign merged, one session went to the unglamorous last stretch: inte
 
 **A slip, owned.** A documentation-only save went out alongside a test run that then failed. No app code was affected, but it broke the rule that every save waits for the type check and the tests. It was reported in the next status update along with the fix: a save always waits for the result.
 
+**The last phone checks, and a bug report that was wrong in a useful way.** Two more TestFlight builds each passed the full release check on my phone. From the first I sent back changes to the Build screen, including a report that a workout's only round couldn't be deleted. The team checked before fixing: the round could be deleted three ways from its own menu, and nothing refused it. The real gap was that the list itself offered no way to delete, so a row now swipes to Delete with Undo, as rows do elsewhere in the app. Fixing the bug as reported would have changed nothing a user could see.
+
+**A scope call at the finish line.** With the release candidate passed, I asked for accounts and workout tracking, modelled on how the most successful fitness and habit apps bring people back. That reverses two earlier choices: no accounts or server, and workout history removed on purpose. The recommendation was to release 1.0 first and ship tracking as 1.1, and I agreed. Accounts bring Sign in with Apple, in-app account deletion, a rewritten privacy policy, new App Store privacy answers and new Terms. That is a project with its own research, spec and review, not a late addition to a build that had just passed. The cost is stated in the log: 1.0 ships without tracking, and 1.1 asks everyone to accept new Terms.
+
 ---
 
 ## 12. Lessons for other PMs
@@ -277,6 +281,8 @@ With the redesign merged, one session went to the unglamorous last stretch: inte
 - **Show the target beside the result.** A before-and-after page can look like progress, or like a lack of it. Putting the approved design in the middle column shows exactly how far there is to go.
 - **An intermittent failure is a bug until proven otherwise.** Re-running until it's green hides it. Diagnosing it showed the app was right, and the stricter tests now protect it.
 - **Engineering finds product gaps; the PM decides them.** A gap found while debugging comes back as a question with a recommendation, not a quiet change.
+- **Check the owner's bug reports too.** Mine was wrong about the cause and right that something was missing. Reproducing it first found the real gap.
+- **A new idea at the finish line is the next version.** Ship what passed, then give the new work its own research and spec.
 
 ---
 
@@ -285,7 +291,9 @@ With the redesign merged, one session went to the unglamorous last stretch: inte
 - The engine rebuild, the native audio player and background coaching are built and tested.
 - The UX audit's broken items (Batch A), the rename to Mitts and the rebuilt coach voice in both voices are built.
 - The Card redesign is built and passed my release check on a TestFlight build, then was merged.
-- The release scans pass: no placeholder text, no dead buttons, and every line the trainer can say has a recording.
-- Left before App Store resubmission: the logo licence check, one more TestFlight build, and my approval of the App Review notes.
+- The 1.0 release candidate is in TestFlight and passed my phone check on 6 December.
+- The release scans pass on that build: no placeholder text, no dead buttons, and every line the trainer can say has a recording.
+- Left before App Store resubmission: the logo licence check and my approval of the App Review notes.
+- Next, as version 1.1: accounts and workout tracking. Research and a spec come first; nothing is built until I approve them.
 
 The app isn't released yet. Nothing in this repo claims users, ratings or revenue.
